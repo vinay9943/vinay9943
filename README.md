@@ -107,17 +107,7 @@ I aspire to become a **Data Engineer**, building scalable data pipelines and clo
 
 </p>
 
-## 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vinay9943&theme=tokyo-night" width="600"/>
-</p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vinay9943&theme=tokyonight" width="500" />
-</p>
 
 
 ## 📫 Connect With Me
